@@ -1,2 +1,7 @@
 # sandbox
-Scratch space: small experiments and practice
+
+Scratch space for small experiments and practice.
+
+## Files
+
+- `notes.md` - running scratch notes
